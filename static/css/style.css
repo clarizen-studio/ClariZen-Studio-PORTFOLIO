@@ -413,6 +413,45 @@ nav a:hover {
   background-color: white;
   color: black;
 }
+/* ================================================ Testimendols ================================================== */
+.testi-sec{
+  height: 85vh;
+  background: linear-gradient(135deg, #7c3aed, #06b6d4);
+}
+.testi-sec h1{
+  text-align: center;
+  color: white;
+  font-size: 4rem;
+  font-family: verdana;
+  padding-top: 2rem;
+  justify-self: center;
+  border-bottom: 2px solid black;
+}
+.testimendol-container{
+  /* flex: 0 0 100vw; */
+  height: 75%;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: space-evenly;
+  font-size: clamp(1.6rem, 3.5vw, 3rem);
+  color: white;
+  /* margin: 0 3rem; */
+    width: min(1100px, 95%);
+  margin-inline: auto;
+  
+}
+.testimendol-box{
+  background: linear-gradient(135deg, #7c3aed, #7335e0);
+  font-size: 1rem;
+  border-radius: 7px;
+  padding: 1rem;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.35);
+}
+.testimendol-box:hover{
+  transform: translateY(-8px);
+  transition-duration: 0.3s;
+}
 /* ================================================ FOOTER ================================================== */
 footer {
   color: #bfc7d3;

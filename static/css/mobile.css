@@ -144,6 +144,22 @@ About Us Page > MAX-495px
     width: min(90%);
     text-align: left;
 }
+/* ==============
+Testimendol > MAX-495px
+================= */
+.testimendol-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    /* align-items: center; */
+    /* gap: 1rem; */
+}
+.testi-sec h1{
+    font-size: 2.5rem;
+}
+/* .testi-sec {
+    height: 80vh;
+} */
 
 }
 
