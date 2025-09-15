@@ -1,7 +1,178 @@
 /* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+MAX-WIDTH = 400
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< */
+@media ( max-width: 400px) {
+/* ==========
+HEADER -max-400
+============= */
+header{
+    /* z-index: 100; */
+    border-bottom: 1px solid white;
+}
+.nav-container{
+    padding: 5px 15px;
+}
+.burger-menu {
+    display: flex;
+    /* margin-top: 17px; */
+    
+}
+nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    margin-top: 0;
+    padding: 15px 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    max-height: 0;
+}
+        
+nav.active {
+    display: flex;
+    max-height: 500px;
+    transition: max-height 0.5s ease-in;
+}
+        
+nav a {
+    width: 100%;
+    padding: 15px;
+    border-radius: 0;
+    margin: 0;
+}
+        
+nav a:hover {
+    padding: 15px;
+}
+        
+.contact-btn {
+    margin-top: 10px;
+}
+/* ======================= 
+Hero Section-max-400
+===========================*/
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* padding-top: 7rem; */
+}
+/* ======================= 
+About Section-max-400
+===========================*/
+.about{
+    width: 100%;
+}
+.h-cont{
+    font-size: 1rem;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    
+}
+.h-cont h1{
+    text-transform: uppercase;
+}
+#h-cont-1{
+    display: none;
+}
+.services-list h1{
+    font-size: 3.5rem;
+}
+/* ===================
+LOOK SECTION
+====================== */
+.look-btns{
+    gap: 1rem;
+}
+.look-btn-1{
+    padding: 15px;
+}
+.look-btn-2{
+    padding: 15px;
+    
+}
+
+/* ============
+INDEX-SERVICES
+=============== */
+  .service-header { padding:12px; }
+  .service-desc { padding-left:12px; padding-right:12px; }
+
+
+/* subtle hover bounce */
+.service-header:hover .service-item { transform: translateY(0px);}
+/* ==============
+FOOTER
+================= */
+.col { 
+    min-width: 100%; 
+}
+.copyright { 
+    justify-content:center;
+    text-align:center;
+}
+/* ================
+Services Page
+=================== */
+.services-card{
+    margin: 0 0 2rem;
+}
+
+/* ==============
+Samples Page > MAX-400px
+================= */
+  .samples-card{
+    grid-column: span 12;
+  }
+  .samples-grid{
+    margin: 0 2.2rem;
+  }
+/* ==============
+Contact Page > MAX-400px
+================= */
+.contact-page-h4{
+    padding: 8rem 1rem 0 1rem;
+    text-align: left;
+}
+.contact-form-container{
+    padding: 2rem 1rem;
+}
+/* ==============
+About Us Page > MAX-400px
+================= */
+.about-page-desc{
+    width: min(90%);
+    text-align: left;
+}
+/* ==============
+Testimendol > MAX-400px
+================= */
+.testimendol-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* align-items: center; */
+    /* gap: 1rem; */
+}
+.testi-sec h1{
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+.testimendol-box{
+    font-size: 1.1rem;
+}
+.testi-sec{
+    height: 100vh;
+}
+}
+
+/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 MAX-WIDTH = 495
 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< */
-@media ( max-width: 495px) {
+@media (min-width: 401px) and ( max-width: 495px) {
 /* ==========
 HEADER -max-495
 ============= */
@@ -150,16 +321,17 @@ Testimendol > MAX-495px
 .testimendol-container {
     display: flex;
     flex-direction: column;
-    gap: 0;
+    gap: 1rem;
     /* align-items: center; */
     /* gap: 1rem; */
 }
 .testi-sec h1{
     font-size: 2.5rem;
+    margin-bottom: 2rem;
 }
-/* .testi-sec {
-    height: 80vh;
-} */
+.testimendol-box{
+    font-size: 1.1rem;
+}
 
 }
 
@@ -242,6 +414,4 @@ Services Page
 }
 
 }
-/* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-Samples and Projects Grids
-<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< */
+
