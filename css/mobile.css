@@ -167,6 +167,10 @@ Testimendol > MAX-400px
 .testi-sec{
     height: 100vh;
 }
+/* contact us page */
+.contact-container{
+    padding: 2rem;
+}
 }
 
 /* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
@@ -332,7 +336,10 @@ Testimendol > MAX-495px
 .testimendol-box{
     font-size: 1.1rem;
 }
-
+/* contact us page */
+.contact-container{
+    padding: 3rem 4rem;
+}
 }
 
 /* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>

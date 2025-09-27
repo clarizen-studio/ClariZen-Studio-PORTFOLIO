@@ -31,6 +31,7 @@ Buttons
 }
 .y-btn:hover{
   background-color: white;
+  cursor: pointer;
   /* color: black; */
 }
 .wb-btn{
@@ -45,6 +46,7 @@ Buttons
 .wb-btn:hover{
   background-color: white;
   color: black;
+  cursor: pointer;
 }
 
 /* >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
@@ -899,21 +901,34 @@ Contact US-PAGE STYLING
     font-size: large;
     font-family: verdana;
 }
-.contact-form-container{
-    display: flex;
-    justify-self: center;
-    background-color: white;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.763);
-    padding: 2rem 4rem;
-    border-radius: 7px;
-    margin: 2rem 0;
-    background: linear-gradient(135deg, #7c3aed, #06b6d4);
-}
-.contact-form{
+.contact-container{
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    justify-self: center;
+    /* align-items: center; */
+    /* background-color: white; */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.763);
+    padding: 3rem 6rem 1rem;
+    border-radius: 7px;
+    margin-top: 3.5rem;
+    background: linear-gradient(135deg, #7c3aed, #06b6d4);
 }
+.contact-a{
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  color: black;
+  background-color: white;
+  padding: 0 30px 0 5px;
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+.contact-a:hover{
+  background-color: rgba(255, 255, 255, 0.699);
+  /* color: white; */
+}
+
 
 
 /* ################################################################################# */
